@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Pengingat Kegiatan</string>
+    
+    <!-- Main Screen -->
+    <string name="empty_state_message">Belum ada kegiatan.\nTambahkan kegiatan baru dengan tombol + di bawah.</string>
+    <string name="add_activity">Tambah Kegiatan</string>
+    
+    <!-- Add Activity Dialog -->
+    <string name="dialog_title">Tambah Kegiatan</string>
+    <string name="description_hint">Deskripsi kegiatan</string>
+    <string name="select_date">Pilih Tanggal</string>
+    <string name="select_time">Pilih Waktu</string>
+    <string name="selected_datetime">Tanggal &amp; Waktu: %s</string>
+    <string name="save">Simpan</string>
+    <string name="cancel">Batal</string>
+    
+    <!-- Validation Messages -->
+    <string name="error_empty_description">Deskripsi tidak boleh kosong</string>
+    <string name="error_past_datetime">Tanggal dan waktu harus di masa depan</string>
+    <string name="error_description_too_long">Deskripsi maksimal 200 karakter</string>
+    
+    <!-- Error Messages -->
+    <string name="error_save_activity">Gagal menyimpan kegiatan. Silakan coba lagi.</string>
+    <string name="error_delete_activity">Gagal menghapus kegiatan. Silakan coba lagi.</string>
+    <string name="error_load_activities">Tidak dapat memuat kegiatan</string>
+    <string name="error_schedule_notification">Gagal menjadwalkan pengingat</string>
+    
+    <!-- Permission Messages -->
+    <string name="permission_notification_required">Izin notifikasi diperlukan untuk pengingat kegiatan</string>
+    <string name="permission_notification_warning">Notifikasi tidak akan berfungsi tanpa izin</string>
+    
+    <!-- Notification -->
+    <string name="notification_channel_name">Pengingat Kegiatan</string>
+    <string name="notification_channel_description">Notifikasi untuk mengingatkan kegiatan harian</string>
+    <string name="notification_title">Pengingat Kegiatan</string>
+    
+    <!-- Content Description -->
+    <string name="delete_activity">Hapus kegiatan</string>
+</resources>
